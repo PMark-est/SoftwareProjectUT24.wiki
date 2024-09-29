@@ -1,8 +1,8 @@
 # Project plan
 ## Project roles
-    * Leader(little bit of everything: project management, testing, code review etc): Marko
-    * developers: Ilja and Anton
-    * tester: Kristjan.
+* Leader(little bit of everything: project management, testing, code review etc): 
+* developers: Ilja and Anton
+* tester: Kristjan.
 ## Communication means.
 Communication among the team members happens mainly in Discord on agreed times. Communication between the team and the customer happens in Microsoft Teams on agreed times as well.
     
