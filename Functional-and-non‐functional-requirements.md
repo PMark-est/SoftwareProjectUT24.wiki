@@ -2,7 +2,7 @@
 ## MUST HAVE
 1. As a researcher, I would like for there to be a popup above a grammar mistake that suggests correct grammar, so I can analyse it more conveniently. 
 2. As a researcher, I would like for there to be a popup above a spelling mistake that suggests the correct word, so that I can analyze it more conveniently
-3. As a researcher, I would like to see why something is a mistake, so I can conduct my research more conveniently. (must have)
+3. As a researcher, I would like to see why something is a mistake, so I can conduct my research more conveniently.
 4. As a researcher, I would like to be able to search for sentences containing the search word, so I can find the exact sentences I need.
 5. As a researcher, I would like to search for words that begin with, end with or contain the search word, so I can find the exact sentences I need.
 6. As a researcher, I would like to be able to choose between different corpuses used during the search, so I can control the source of the result sentences.
