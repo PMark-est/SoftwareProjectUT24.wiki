@@ -23,7 +23,8 @@ Document core use cases (15 min)\
 Document product vision (1h)\
 Make project plan (4h)
 
-### Iteration 2, 3 weeks, total hours: 
+### Iteration 2, 3 weeks, total hours:
+Discussing work distribution(1h)\
 Implement use case 1 (10h)\
 Meeting with customer and feedback retro (2h)\
 Refine implementation of use case 1 if needed (5h)\
@@ -32,11 +33,13 @@ Meeting with customer and feedback retro (2h)\
 Refine implementation of use case 2 if needed (5h)
 
 ### Iteration 3, 3 weeks, total hours:
+Discussing work distribution(1h)\
 Implementation of remaining functionalities (10h)\
 Meeting with client and feedback retro (2h)\
 Refine and repeat if needed (5h)
 
 ### Iteration 4, 3 weeks, total hours:
+Discussing work distribution(1h)\
 Implementation of remaining functionalities (10h)\
 Meeting with client and feedback retro (2h)\
 Refine and repeat if needed (5h)
