@@ -1,6 +1,6 @@
 # Project plan
 ## Project roles
-* Leader(little bit of everything: project management, testing, code review etc): 
+* Leader(little bit of everything: project management, testing, code review etc): Marko
 * developers: Ilja and Anton
 * tester: Kristjan.
 ## Communication means.
