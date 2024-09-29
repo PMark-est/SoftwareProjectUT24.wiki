@@ -24,22 +24,22 @@ Document product vision (1h)\
 Make project plan (4h)
 
 ### Iteration 2, 3 weeks, total hours:
-Discussing work distribution(1h)\
-Implement use case 1 (10h)\
-Meeting with customer and feedback retro (2h)\
+Discussing iteration plan(2h)\
+Implement use case 1 (15h)\
+Meeting with customer and feedback retro (4h)\
 Refine implementation of use case 1 if needed (5h)\
-Implement use case 2 (10h)\
-Meeting with customer and feedback retro (2h)\
+Implement use case 2 (15h)\
+Meeting with customer and feedback retro (4h)\
 Refine implementation of use case 2 if needed (5h)
 
 ### Iteration 3, 3 weeks, total hours:
-Discussing work distribution(1h)\
-Implementation of remaining functionalities (10h)\
-Meeting with client and feedback retro (2h)\
-Refine and repeat if needed (5h)
+Discussing iteration plan(1h)\
+Implementation of must have and should have functionalities (30h)\
+Meeting with client and feedback retro (4h)\
+Refine and repeat if needed (15h)
 
 ### Iteration 4, 3 weeks, total hours:
-Discussing work distribution(1h)\
-Implementation of remaining functionalities (10h)\
-Meeting with client and feedback retro (2h)\
-Refine and repeat if needed (5h)
+Discussing iteration plan(1)\
+Implementation of could have and won't have functionalities (25h)\
+Meeting with client and feedback retro (4h)\
+Refine and repeat if needed (20h)
