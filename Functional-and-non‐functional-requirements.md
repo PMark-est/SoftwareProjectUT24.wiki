@@ -5,30 +5,30 @@
 ### MUST HAVE
 
 1. As a researcher, a popup above a grammar mistake suggesting correct grammar so I can analyze it more conveniently.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 2. As a researcher, I want a popup above a spelling mistake suggesting the correct word so I can analyze it more conveniently.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 3. As a researcher, I want grammar mistakes to be highlighted so they can be found faster.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 4. As a researcher, I want spelling mistakes to be highlighted so they can be found faster.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 5. As a researcher, I want to see why something is a mistake so I can conduct my research more conveniently.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 
 ### SHOULD HAVE
 
 6. As a researcher, I would like to be able to see what words are related, so I can understand the intended structure of the sentence.
-   - [UC1]()
+   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
 
@@ -41,13 +41,13 @@
 8. As a researcher, I want to search for words that begin with, end with, or contain the search word so I can find the exact sentences I need.
    - Status: Unassigned
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
-   - [UC2]()
+   - [UC2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc2-filtering-error-annotations-by-category)
    - Status: Assigned
 
 ### SHOULD HAVE
 
 10. As a researcher, I want to be able to differentiate between grammar and spelling mistakes so that I can more conveniently conduct research.
-    - [UC2]()
+    - [UC2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc2-filtering-error-annotations-by-category)
     - Status: Assigned
 
 ## Corpus Management and Control
