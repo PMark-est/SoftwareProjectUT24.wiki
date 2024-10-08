@@ -16,14 +16,14 @@ Ilja: Lead Programmer
 - Iteration 3: coding
 - Iteration 4: coding
 
-  Anton: Lead Designer
+Anton: Lead Designer
 
 - Iteration 1: writing initial documentation
 - Iteration 2: design
 - Iteration 3: design
 - Iteration 4: design
 
-  Kris: Programmer, tester
+Kris: Programmer, tester
 
 - Iteration 1: writing initial documentation
 - Iteration 2: coding, testing
