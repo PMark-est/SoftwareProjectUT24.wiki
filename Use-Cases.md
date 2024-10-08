@@ -1,11 +1,11 @@
 # UC1: Visualizing Error Annotations on Text
 
 - Related Requirements:
-  - #1
-  - #2
-  - #3
-  - #4
-  - #5
+  - [#1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
+  - [#2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
+  - [#3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
+  - [#4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
+  - [#5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
 - Initiating Actor: Researcher
 - Actor’s Goal: See a popup above a grammatical mistake which has correct suggestions in it. The suggestion includes: the correct word and what form the word is of (eg nom form, punctuation, etc)
 - Participating Actor: None
@@ -47,8 +47,8 @@
 # UC2: Filtering Error Annotations by Category
 
 - Related Requirements:
-  - #8
-  - #9
+  - [#8](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
+  - [#9](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
 - Initiating Actor: Researcher
 - Actor’s Goal: Display only specific types of error annotations
 - Participating Actor: None
