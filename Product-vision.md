@@ -2,7 +2,7 @@
 
 - For: Researchers, primarily at EKI, who analyze how Estonian is learnt as a second language.
 - Who: Need a user interface to make researching faster and more convenient.
-The interface for graphic display of error annotation from Korp corpus query system: A web-based interface
+- Interface for graphic display of error annotation from Korp corpus query system: A web-based interface
 - That: Allows researchers to search for sentences containing a word, then see sentences that have grammatical mistakes. It also allows researchers to see what words fit in the wrong words place.
 - Unlike: EMMA, another annotation system, that lacks the many features Korp provides and has a differently formatted dataset
 - Our Product: Offers a feature rich and user-friendly interface to make comprehensive analysis regarding how Estonian is acquired as a second language.
