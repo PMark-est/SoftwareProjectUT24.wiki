@@ -4,7 +4,7 @@
 
 ### MUST HAVE
 
-1. As a researcher, a popup above a grammar mistake suggesting correct grammar so I can analyze it more conveniently.
+1. As a researcher, I want a popup above a grammar mistake suggesting correct grammar so I can analyze it more conveniently.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#1]()
    - Status: Assigned
@@ -27,7 +27,7 @@
 
 ### SHOULD HAVE
 
-6. As a researcher, I would like to be able to see what words are related, so I can understand the intended structure of the sentence.
+6. As a researcher, I want to see what words are related, so I can understand the intended structure of the sentence.
    - Status: Unassigned
 
 ## Search and Filtering
