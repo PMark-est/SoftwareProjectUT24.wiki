@@ -1,14 +1,64 @@
-# Use Case 1: Visualizing Error Annotations on Text
+# UC1: Visualizing Error Annotations on Text
 
-Use Case ID: UC-001\
-Use Case Name: Visualise Error Annotations on Text\
-Primary Actor: Researcher/Teacher\
-Goal: Display the text with error annotations visually highlighted to allow the user to quickly identify language errors in a learner's text
+- Related Requirements:
+  - #1
+  - #2
+  - #3
+  - #4
+  - #5
+- Initiating Actor: Researcher
+- Actor’s Goal: See a popup above a grammatical mistake which has correct suggestions in it. The suggestion includes: the correct word and what form the word is of (eg nom form, punctuation, etc)
+- Participating Actor: None
+- Preconditions: The user has performed a search
+- Postconditions: The frontend is restored to original state and doesn’t show popups related to grammatical mistakes.
+- Flow of Events for Main Success Scenario:
+  - -> 1. The initiating actor clicks on a highlighted word
+  - <- 2. The system renders a popup above each grammatical mistake in the sentence
+- Flow of Events for Extensions:
 
+  - -> 1a. The initiating actor clicks on a highlighted word
+  - <- 2a. The system renders a popup above each grammatical mistake in the sentence
+  - -> 3a. The initiating actor clicks on a highlighted word in another sentence
+  - <- 4a. The system closes all popups related to the first sentence and repeats the steps to render the popups for the new sentence.
 
-# Use Case 2: Filtering Error Annotations by Category
+    ***
 
-Use Case ID: UC-002\
-Use Case Name: Filter Error Annotations by Category\
-Primary Actor: Researcher/Teacher\
-Goal: Allow the user to filter and display only specific types of error annotations (grammar errors, spelling errors etc.).
+  - -> 1b. The initiating actor clicks on a highlighted word
+  - <- 2b. The system renders a popup above each grammatical mistake in the sentence
+  - -> 3b. The initiating actor clicks on a non-highlighted word in another sentence
+  - <- 4b. The system closes all popups related to the first sentence
+
+    ***
+
+  - -> 1c. The initiating actor clicks on a highlighted word
+  - <- 2c. The system renders a popup above each grammatical mistake in the sentence
+  - -> 3c. The initiating actor clicks on a random part of the website so that they stay on the same page
+  - <- 4c. Nothing happens related to the annotations
+
+  ***
+
+  - -> 1d. The initiating actor clicks on a highlighted word
+  - <- 2d. The system renders a popup above each grammatical mistake in the sentence
+  - -> 3d. The initiating actor clicks on a another word in the same sentence
+  - <- 4d. Nothing happens related to the annotations
+  - -> 1d. The initiating actor clicks on a non-highlighted word
+  - <- 2d. No annotations are rendered
+
+# UC2: Filtering Error Annotations by Category
+
+- Related Requirements:
+  - #8
+  - #9
+- Initiating Actor: Researcher
+- Actor’s Goal: Display only specific types of error annotations
+- Participating Actor: None
+- Preconditions: The user has performed a search
+- Postconditions: The page only shows the specific type of error annotations
+- Flow of Events for Main Success Scenario:
+  - -> 1. The researcher clicks on “filter by type of error”
+  - <- 2. The system displays a dropdown list of error types
+  - -> 3. The researcher selects a type of error
+  - <- 4. The system highlights only the words with the specific type of error
+- Flow of Events for Extensions:
+  - -> 3a. The researcher doesn’t select anything
+  - <- 3a1. The system highlights every word with an error
