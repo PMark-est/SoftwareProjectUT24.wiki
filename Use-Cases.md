@@ -41,8 +41,11 @@
   - <- 2d. The system renders a popup above each grammatical mistake in the sentence
   - -> 3d. The initiating actor clicks on a another word in the same sentence
   - <- 4d. Nothing happens related to the annotations
-  - -> 1d. The initiating actor clicks on a non-highlighted word
-  - <- 2d. No annotations are rendered
+
+  ***
+
+  - -> 1e. The initiating actor clicks on a non-highlighted word
+  - <- 2e. No annotations are rendered
 
 # UC2: Filtering Error Annotations by Category
 
