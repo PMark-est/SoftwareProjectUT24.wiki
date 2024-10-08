@@ -28,9 +28,7 @@
 ### SHOULD HAVE
 
 6. As a researcher, I would like to be able to see what words are related, so I can understand the intended structure of the sentence.
-   - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
-   - [#1]()
-   - Status: Assigned
+   - Status: Unassigned
 
 ## Search and Filtering
 
