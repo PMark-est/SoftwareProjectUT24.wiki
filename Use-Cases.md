@@ -50,8 +50,8 @@
 # UC2: Filtering Error Annotations by Category
 
 - Related Requirements:
-  - [#8](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
   - [#9](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
+  - [#10](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
 - Initiating Actor: Researcher
 - Actor’s Goal: Display only specific types of error annotations
 - Participating Actor: None
