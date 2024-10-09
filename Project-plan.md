@@ -91,11 +91,11 @@ A task is done when the corresponding issue or issues are closed, the associated
 
 ## Iteration 2: Initial development, 3 weeks:
 
-- Implement use case 1 (10h, high priority)
+- Implement use case 1 (25h)
 - Backend: Set up API to fetch error-annotated data from Korp (3h).
 - Frontend: Implement UI for displaying text with annotations, using different colors for error categories (5h).
 - Testing: Write unit tests for backend and frontend components, ensuring data is fetched and displayed correctly (2h).
-- Meeting with customer and feedback retro (2h, high priority)
+- Meeting with customer and feedback retro (2h)
 - Prepare demo of use case 1 (30 min).
 - Conduct a meeting and gather feedback from the customer on the implemented use case (1h).
 - Document feedback and discuss any required changes with the team (30 min).
@@ -103,7 +103,7 @@ A task is done when the corresponding issue or issues are closed, the associated
 - Review customer feedback and create a list of required changes (30 min).
 - Modify backend or frontend components as needed (3h).
 - Re-test the updated implementation to ensure all feedback is addressed (1.5h).
-- Implement use case 2 (10h, high priority)
+- Implement use case 2 (25h)
 - Backend: Develop filter logic in API to request specific error categories (3h).
 - Frontend: Create UI components to allow users to select and apply filters to the displayed annotations (5h).
 - Testing: Write tests for filtering functionality to ensure the correct data is displayed (2h).
@@ -111,7 +111,7 @@ A task is done when the corresponding issue or issues are closed, the associated
 - Prepare demo of use case 2 (30 min).
 - Conduct a meeting and collect feedback from the customer (1h).
 - Document feedback and discuss with the team (30 min).
-- Refine implementation of use case 2 if needed (5h, medium priority)
+- Refine implementation of use case 2 if needed (5h)
 - Review feedback and determine necessary refinements (30 min).
 - Adjust backend or frontend functionality as per customer suggestions (3h).
 - Perform final tests to ensure the feature meets customer expectations and works as intended (1.5h).
