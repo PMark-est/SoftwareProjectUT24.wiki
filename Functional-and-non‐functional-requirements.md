@@ -40,8 +40,8 @@
 
 7. As a researcher, I want there to be a drop-down list of all the types of an attribute(e.g lemma: "to be", "tree", etc as drop-down list).
 
-- [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
-  - Status: Unassigned
+   - [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
+   - Status: Unassigned
 
 8. As a researcher, I want to search for sentences based off the correction.
    - [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20)
