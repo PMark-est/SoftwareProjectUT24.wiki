@@ -27,7 +27,7 @@
 5. As a researcher, I want to see why something is a mistake so I can conduct my research more conveniently.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#11](https://github.com/PMark-est/SoftwareProjectUT24/issues/11)
-   - Status: Assigned
+   - Status: Finished
 
 ### SHOULD HAVE
 
@@ -38,22 +38,25 @@
 
 ### MUST HAVE
 
-7. As a researcher, I want to search for sentences containing the search word so I can find the exact sentences I need.
-   - Status: Unassigned
+7. As a researcher, I want there to be a drop-down list of all the types of an attribute(e.g lemma: "to be", "tree", etc as drop-down list).
 
-8. As a researcher, I want to search for words that begin with, end with, or contain the search word so I can find the exact sentences I need.
+- [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
+  - Status: Unassigned
+
+8. As a researcher, I want to search for sentences based off the correction.
+   - [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20)
    - Status: Unassigned
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
    - [UC2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc2-filtering-error-annotations-by-category)
    - [#15](https://github.com/PMark-est/SoftwareProjectUT24/issues/15)
-   - Status: Assigned
+   - Status: Finished
 
 ### SHOULD HAVE
 
 10. As a researcher, I want to be able to differentiate between grammar and spelling mistakes so that I can more conveniently conduct research.
     - [UC2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc2-filtering-error-annotations-by-category)
     - [#16](https://github.com/PMark-est/SoftwareProjectUT24/issues/16)
-    - Status: Assigned
+    - Status: Finished
 
 ## Corpus Management and Control
 
@@ -67,6 +70,7 @@
 12. As a researcher, I want to choose between different corpuses used during the search so I can control the source of the result sentences.
     - Status: Unassigned
 13. As a researcher, I want to be able to add new corpuses through the interface so we can add more data easily.
+    - [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21)
     - Status: Unassigned
 14. As an unauthorized researcher, I want to be able to request access from the interface so I can conveniently request permission.
     - Status: Unassigned
@@ -75,14 +79,14 @@
 
 ### MUST HAVE
 
-15. As a researcher, I want to choose the presentation mode of the results (list, syntax tree, KWIC, map, etc.) so I can choose the most comfortable mode for my needs.
+15. As a researcher, I want to choose the presentation mode of the results (KWIC or Context) so I can choose the most comfortable mode for my needs.
+    - [#22](https://github.com/PMark-est/SoftwareProjectUT24/issues/22)
     - Status: Unassigned
-16. As a researcher, I want to see additional details of a sentence and its words (e.g., morphological properties, sentence source) by clicking on words so I can access this information when needed.
-    - Status: Unassigned
-17. As a researcher, I want a syntax tree for each sentence so I can analyze the sentence structure.
+16. As a researcher, I want to search based off of additional details of a sentence and its words (e.g., morphological properties, sentence source).
+    - [#19](https://github.com/PMark-est/SoftwareProjectUT24/issues/19)
     - Status: Unassigned
 
-### SHOULD HAVE
+### COULD HAVE
 
 18. As a researcher, I want to click on a word to view details of the mistake, such as error type and suggested corrections, so I can do a deeper analysis.
     - Status: Unassigned
