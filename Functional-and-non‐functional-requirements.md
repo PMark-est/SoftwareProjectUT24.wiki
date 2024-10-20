@@ -8,22 +8,22 @@
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#7](https://github.com/PMark-est/SoftwareProjectUT24/issues/7)
    - [#10](https://github.com/PMark-est/SoftwareProjectUT24/issues/10)
-   - Status: Assigned
+   - Status: Finished
 2. As a researcher, I want a popup above a spelling mistake suggesting the correct word so I can analyze it more conveniently.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#7](https://github.com/PMark-est/SoftwareProjectUT24/issues/7)
    - [#10](https://github.com/PMark-est/SoftwareProjectUT24/issues/10)
-   - Status: Assigned
+   - Status: Finished
 3. As a researcher, I want grammar mistakes to be highlighted so they can be found faster.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#8](https://github.com/PMark-est/SoftwareProjectUT24/issues/8)
    - [#9](https://github.com/PMark-est/SoftwareProjectUT24/issues/9)
-   - Status: Assigned
+   - Status: Finished
 4. As a researcher, I want spelling mistakes to be highlighted so they can be found faster.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#8](https://github.com/PMark-est/SoftwareProjectUT24/issues/8)
    - [#9](https://github.com/PMark-est/SoftwareProjectUT24/issues/9)
-   - Status: Assigned
+   - Status: Finished
 5. As a researcher, I want to see why something is a mistake so I can conduct my research more conveniently.
    - [UC1](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc1-visualizing-error-annotations-on-text)
    - [#11](https://github.com/PMark-est/SoftwareProjectUT24/issues/11)
@@ -40,6 +40,7 @@
 
 7. As a researcher, I want to search for sentences containing the search word so I can find the exact sentences I need.
    - Status: Unassigned
+
 8. As a researcher, I want to search for words that begin with, end with, or contain the search word so I can find the exact sentences I need.
    - Status: Unassigned
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
