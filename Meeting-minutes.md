@@ -1,3 +1,3 @@
 # Seperate page to keep track of meeting minutes
 
-## Meeting minutes: 3 hours
+## Meeting minutes: 4.5 hours
