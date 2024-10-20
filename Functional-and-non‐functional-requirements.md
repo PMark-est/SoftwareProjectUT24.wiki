@@ -32,6 +32,7 @@
 ### SHOULD HAVE
 
 6. As a researcher, I want to see what words are related, so I can understand the intended structure of the sentence.
+   - [#28](https://github.com/PMark-est/SoftwareProjectUT24/issues/28)
    - Status: Unassigned
 
 ## Search and Filtering
@@ -43,7 +44,7 @@
    - [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
    - Status: Unassigned
 
-8. As a researcher, I want to search for sentences based off the correction.
+8. As a researcher, I want to search for sentences based off the correction, so that I find incorrect sentences based on the correction.
    - [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20)
    - Status: Unassigned
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
@@ -63,16 +64,19 @@
 ### SHOULD HAVE
 
 11. As a researcher, I want to log in securely and access restricted corpuses so that only authorized users can view sensitive data.
+    - [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21)
     - Status: Unassigned
 
 ### COULD HAVE
 
-12. As a researcher, I want to choose between different corpuses used during the search so I can control the source of the result sentences.
+12. As a researcher, I want to be able to edit the config files of the corpus, so that I can add different search/metadata features to the sentences.
+    - [#26](https://github.com/PMark-est/SoftwareProjectUT24/issues/26)
     - Status: Unassigned
 13. As a researcher, I want to be able to add new corpuses through the interface so we can add more data easily.
     - [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21)
     - Status: Unassigned
 14. As an unauthorized researcher, I want to be able to request access from the interface so I can conveniently request permission.
+    - [#27](https://github.com/PMark-est/SoftwareProjectUT24/issues/27)
     - Status: Unassigned
 
 ## Error Analysis and Presentation
@@ -88,9 +92,11 @@
 
 ### COULD HAVE
 
-18. As a researcher, I want to click on a word to view details of the mistake, such as error type and suggested corrections, so I can do a deeper analysis.
+18. As a researcher, I want different types of errors to be highlighted in different colors, so that I can more easily identify the same type of errors.
+    - [#24](https://github.com/PMark-est/SoftwareProjectUT24/issues/24)
     - Status: Unassigned
-19. As a researcher, I want to view error statistics (total errors, error type frequencies) for a text or corpus so I can better understand error patterns.
+19. As a researcher, I want to be able to see all the errors on a given sentence so that I can better understand what the corrected sentence looks like.
+    - [#25](https://github.com/PMark-est/SoftwareProjectUT24/issues/25)
     - Status: Unassigned
 
 ## Export and Annotation
