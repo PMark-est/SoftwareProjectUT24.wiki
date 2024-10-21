@@ -89,7 +89,7 @@ A task is done when the corresponding issue or issues are closed, the associated
 - Define the process for receiving and incorporating customer feedback (30 min).
 - Finalize and review the project plan with the team for agreement (1h).
 
-## Iteration 2: Initial development, 3 weeks:
+## Iteration 2: Initial development, 3 weeks: 177 total hours (46, 39, 38, 54, hours individually)
 
 - Implement use case 1 (25h)
   - Backend: Set up API to fetch error-annotated data from Korp (3h).
@@ -118,12 +118,42 @@ A task is done when the corresponding issue or issues are closed, the associated
 
 ### Iteration 3, 3 weeks, total hours:
 
-- Implementation of remaining functionalities (10h)
-- Meeting with client and feedback retro (2h)
-- Refine and repeat if needed (5h)
+- Implementation of use case 3 (55hrs)
+  - Implement issue [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23) (30hrs)
+  - Implement Issue [#19](https://github.com/PMark-est/SoftwareProjectUT24/issues/19) (25hrs)
+- Designer comes up with a user friendly design (20hrs)
+- Implement design (4hrs)
+- Fix any bugs we've discovered (5hrs)
+- Meeting with client (3hrs)
+  - Discuss feature (0.5hrs)
+  - Gather feedback (0.5hrs)
+  - Retro with team (2hrs)
+- Refine use case 3 if needed (10hrs)
+- Implentation of use case 4 (75rhs)
+  - Implementation of issue [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20) (15hrs)
+  - Implementation of issue [#24](https://github.com/PMark-est/SoftwareProjectUT24/issues/24) (15hrs)
+  - Implementation of issue [#25](https://github.com/PMark-est/SoftwareProjectUT24/issues/25) (15hrs)
+  - Implementation of issue [#28](https://github.com/PMark-est/SoftwareProjectUT24/issues/28) (30hrs)
+- Designer comes up with a user friendly design (35hrs)
+- Implement design (9hrs)
+- Fix any bugs we've discovered (4hrs)
+- Meeting with client (3hrs)
+  - Discuss feature (0.5hrs)
+  - Gather feedback (0.5hrs)
+  - Retro with team (2 hrs)
+- Refine use case 4 if needed (15hrs)
 
 ### Iteration 4, 3 weeks, total hours:
 
-- Implementation of remaining functionalities (10h)
-- Meeting with client and feedback retro (2h)
-- Refine and repeat if needed (5h)
+- Implentation of use case 5 (55hrs)
+  - Implementation of issue [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21) (25hrs)
+  - Implementation of issue [#26](https://github.com/PMark-est/SoftwareProjectUT24/issues/26) (20hrs)
+  - Implementation of issue [#27](https://github.com/PMark-est/SoftwareProjectUT24/issues/27) (10hrs)
+- Designer comes up with a user friendly design (15hrs)
+- Implement design (4hrs)
+- Fix any bugs we've discovered (3hrs)
+- Meeting with client (3hrs)
+  - Discuss feature (0.5hrs)
+  - Gather feedback (0.5hrs)
+  - Retro with team (2hrs)
+- Refine use case 5 if needed (10hrs)
