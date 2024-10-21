@@ -67,18 +67,22 @@
 ### SHOULD HAVE
 
 11. As a researcher, I want to log in securely and access restricted corpuses so that only authorized users can view sensitive data.
+    - [UC5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc5-corpus-adding-by-logged-in-user)
     - [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21)
     - Status: Unassigned
 
 ### COULD HAVE
 
 12. As a researcher, I want to be able to edit the config files of the corpus, so that I can add different search/metadata features to the sentences.
+    - [UC5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc5-corpus-adding-by-logged-in-user)
     - [#26](https://github.com/PMark-est/SoftwareProjectUT24/issues/26)
     - Status: Unassigned
 13. As a researcher, I want to be able to add new corpuses through the interface so we can add more data easily.
+    - [UC5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc5-corpus-adding-by-logged-in-user)
     - [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21)
     - Status: Unassigned
 14. As an unauthorized researcher, I want to be able to request access from the interface so I can conveniently request permission.
+    - [UC5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc5-corpus-adding-by-logged-in-user)
     - [#27](https://github.com/PMark-est/SoftwareProjectUT24/issues/27)
     - Status: Unassigned
 
