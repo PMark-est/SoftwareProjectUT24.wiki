@@ -70,7 +70,7 @@
 
 
 
-# UC3: Extended search based off attributes
+# UC3: Extended search based off attributes in corpus
 
 - Related Requirements:
   - [#7](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
@@ -83,6 +83,26 @@
 - Flow of Events for Main Success Scenario:
   - -> 1. The researcher selects the attribute type and value, then clicks search
   - <- 2. The system responds with sentences that have an attribute with the given value
+- Flow of Events for Extensions:
+  - -> 1a. The researcher hasn't put in any inputs and presses search
+  - <- 2a. The system returns nothing
+
+# UC4: Advanced search and visualisation
+
+- Related Requirements:
+  - [#8](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
+  - [#18](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-analysis-and-presentation)
+  - [#19](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-analysis-and-presentation)
+- Initiating Actor: Researcher
+- Actor’s Goal: To find sentences that have the search term in the suggestion, as well as seeing the results in a more comprehensive way
+- Participating Actor: None
+- Preconditions: The user is on the search page
+- Postconditions: The page renders sentences that also have the search term in the error_correction field, and highlights the words and renders the popups in a more elegant way
+- Flow of Events for Main Success Scenario:
+  - -> 1. The user searches for a word
+  - <- 2. The system responds with sentences containing that word, and incorrect words that have the search term as a correction
+  - -> 3. The researcher clicks on a highlighted word
+  - <- 4. The system renders a popup on every sentence on the word
 - Flow of Events for Extensions:
   - -> 1a. The researcher hasn't put in any inputs and presses search
   - <- 2a. The system returns nothing
