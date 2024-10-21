@@ -53,7 +53,7 @@
   - [#9](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
   - [#10](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
 - Initiating Actor: Researcher
-- Actor’s Goal: Display only specific types of error annotations
+- Actor’s Goal: See search results that are colour-coded/highlighted
 - Participating Actor: None
 - Preconditions: The user has performed a search
 - Postconditions: The page only shows the specific type of error annotations
@@ -63,5 +63,27 @@
   - -> 3. The researcher selects a type of error
   - <- 4. The system highlights only the words with the specific type of error
 - Flow of Events for Extensions:
-  - -> 3a. The researcher doesn’t select anything
-  - <- 3a1. The system highlights every word with an error
+  - -> 1a. The researcher an error type selected
+  - <- 2a. The system responds with the filtered sentences
+  - -> 3a. The researcher selects another error type
+  - <- 4a. The system responds the new sentences that correspond with the filter type
+
+
+
+# UC3: Extended search based off attributes
+
+- Related Requirements:
+  - [#7](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
+  - [#16](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-analysis-and-presentation)
+- Initiating Actor: Researcher
+- Actor’s Goal: Search for sentences bassed off available attributes
+- Participating Actor: None
+- Preconditions: The user has selected an attribute or attributes to search based off of
+- Postconditions: The page renders results which correspond to the search criteria
+- Flow of Events for Main Success Scenario:
+  - -> 1. The researcher selects the attribute type and value, then clicks search
+  - <- 2. The system responds with sentences that have an attribute with the given value
+- Flow of Events for Extensions:
+  - -> 1a. The researcher hasn't put in any inputs and presses search
+  - <- 2a. The system returns nothing
+
