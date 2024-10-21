@@ -132,14 +132,14 @@
   - -> 3a. The researcher adds a .vrt annotated corpus file via the "add corpus" button
   - <- 4a. The system returns an error message if it failed the encoding process
 ---
-  - -> 1c. The researcher logs in
-  - <- 2c. The system displays a success message and displays a "add corpus" button
-  - -> 3c. The researcher adds a .vrt annotated corpus file via the "add corpus" button
-  - <- 4c. The system encodes the file and allows it to be selected in the frontend
-  - -> 5c. The researcher configures the corpus
-  - <- 6c. The system acknowledges the changes
+  - -> 1b. The researcher logs in
+  - <- 2b. The system displays a success message and displays a "add corpus" button
+  - -> 3b. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 4b. The system encodes the file and allows it to be selected in the frontend
+  - -> 5b. The researcher configures the corpus
+  - <- 6b. The system acknowledges the changes
 ---
-  - -> 1d. The researcher requests access
-  - <- 2d. The system displays a popup asking for their email and reason/explination
-  - -> 3d. The researcher fills out the form and clicks send
-  - <- 4d. The system automatically sends an email to the client
+  - -> 1c. The researcher requests access
+  - <- 2c. The system displays a popup asking for their email and reason/explination
+  - -> 3c. The researcher fills out the form and clicks send
+  - <- 4c. The system automatically sends an email to the client
