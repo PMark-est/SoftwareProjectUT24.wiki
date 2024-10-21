@@ -41,6 +41,7 @@
 
 7. As a researcher, I want there to be a drop-down list of all the types of an attribute(e.g lemma: "to be", "tree", etc as drop-down list).
 
+   - [UC3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc3-extended-search-based-off-attributes)
    - [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
    - Status: Unassigned
 
@@ -87,6 +88,7 @@
     - [#22](https://github.com/PMark-est/SoftwareProjectUT24/issues/22)
     - Status: Unassigned
 16. As a researcher, I want to search based off of additional details of a sentence and its words (e.g., morphological properties, sentence source).
+    - [UC3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc3-extended-search-based-off-attributes)
     - [#19](https://github.com/PMark-est/SoftwareProjectUT24/issues/19)
     - Status: Unassigned
 
