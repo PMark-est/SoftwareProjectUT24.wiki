@@ -90,6 +90,7 @@
 # UC4: Advanced search and visualisation
 
 - Related Requirements:
+  - [#6](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-detection-and-suggestions)
   - [#8](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#search-and-filtering)
   - [#18](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-analysis-and-presentation)
   - [#19](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#error-analysis-and-presentation)
@@ -102,8 +103,43 @@
   - -> 1. The user searches for a word
   - <- 2. The system responds with sentences containing that word, and incorrect words that have the search term as a correction
   - -> 3. The researcher clicks on a highlighted word
-  - <- 4. The system renders a popup on every sentence on the word
+  - <- 4. The system renders a popup on every sentence on the word, and displays how each word is related to each other
 - Flow of Events for Extensions:
   - -> 1a. The researcher hasn't put in any inputs and presses search
   - <- 2a. The system returns nothing
 
+
+# UC5: Corpus adding by logged in user
+
+- Related Requirements:
+  - [#11](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
+  - [#12](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
+  - [#13](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
+  - [#14](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
+- Initiating Actor: Researcher
+- Actor’s Goal: To add a new corpus to the system and configure it
+- Participating Actor: None
+- Preconditions: The user is not logged in
+- Postconditions: The corpus is selectable and queriable
+- Flow of Events for Main Success Scenario:
+  - -> 1. The researcher logs in
+  - <- 2. The system displays a success message and displays a "add corpus" button
+  - -> 3. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 4. The system encodes the file and allows it to be selected in the frontend
+- Flow of Events for Extensions:
+  - -> 1a. The researcher logs in
+  - <- 2a. The system displays a success message and displays a "add corpus" button
+  - -> 3a. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 4a. The system returns an error message if it failed the encoding process
+---
+  - -> 1c. The researcher logs in
+  - <- 2c. The system displays a success message and displays a "add corpus" button
+  - -> 3c. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 4c. The system encodes the file and allows it to be selected in the frontend
+  - -> 5c. The researcher configures the corpus
+  - <- 6c. The system acknowledges the changes
+---
+  - -> 1d. The researcher requests access
+  - <- 2d. The system displays a popup asking for their email and reason/explination
+  - -> 3d. The researcher fills out the form and clicks send
+  - <- 4d. The system automatically sends an email to the client
