@@ -32,6 +32,7 @@
 ### SHOULD HAVE
 
 6. As a researcher, I want to see what words are related, so I can understand the intended structure of the sentence.
+   - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
    - [#28](https://github.com/PMark-est/SoftwareProjectUT24/issues/28)
    - Status: Unassigned
 
@@ -46,6 +47,7 @@
    - Status: Unassigned
 
 8. As a researcher, I want to search for sentences based off the correction, so that I find incorrect sentences based on the correction.
+   - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
    - [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20)
    - Status: Unassigned
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
@@ -95,9 +97,11 @@
 ### COULD HAVE
 
 18. As a researcher, I want different types of errors to be highlighted in different colors, so that I can more easily identify the same type of errors.
+    - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
     - [#24](https://github.com/PMark-est/SoftwareProjectUT24/issues/24)
     - Status: Unassigned
 19. As a researcher, I want to be able to see all the errors on a given sentence so that I can better understand what the corrected sentence looks like.
+    - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
     - [#25](https://github.com/PMark-est/SoftwareProjectUT24/issues/25)
     - Status: Unassigned
 
