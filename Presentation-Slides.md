@@ -1,2 +1,2 @@
-# Slides
-![image](https://github.com/user-attachments/assets/96c73c91-e6c0-4e0e-821d-f547824461be)
+
+# [Google drive link to slides](https://docs.google.com/presentation/d/1CB3SZ30BfiQxhZktdl3FDrgRWpYhK1jaYj4dsu2nqNM/edit?usp=sharing)
