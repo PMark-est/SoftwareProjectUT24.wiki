@@ -116,7 +116,7 @@ A task is done when the corresponding issue or issues are closed, the associated
   - Adjust backend or frontend functionality as per customer suggestions (3h).
   - Perform final tests to ensure the feature meets customer expectations and works as intended (1.5h).
 
-### Iteration 3, 3 weeks, total hours:
+## Iteration 3, 3 weeks, total hours: 182h (45h, 50h, 40h, 47h, individual work)
 
 - Implementation of use case 3 (55hrs)
   - Implement issue [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23) (30hrs)
@@ -143,7 +143,7 @@ A task is done when the corresponding issue or issues are closed, the associated
   - Retro with team (2 hrs)
 - Refine use case 4 if needed (15hrs)
 
-### Iteration 4, 3 weeks, total hours:
+## Iteration 4, 3 weeks, total hours:
 
 - Implentation of use case 5 (55hrs)
   - Implementation of issue [#21](https://github.com/PMark-est/SoftwareProjectUT24/issues/21) (25hrs)
@@ -157,3 +157,11 @@ A task is done when the corresponding issue or issues are closed, the associated
   - Gather feedback (0.5hrs)
   - Retro with team (2hrs)
 - Refine use case 5 if needed (10hrs)
+
+- Implentation of use case 6 (40hrs)
+- Fix any bugs we've discovered (10hrs)
+- Meeting with client (2hrs)
+  - Discuss feature (0.5hrs)
+  - Gather feedback (0.5hrs)
+  - Retro with team (1hrs)
+- Refine use case 6 if needed (20hrs)
