@@ -143,3 +143,17 @@
   - <- 2c. The system displays a popup asking for their email and reason/explination
   - -> 3c. The researcher fills out the form and clicks send
   - <- 4c. The system automatically sends an email to the client
+
+# UC6: Visualizing Syntax Trees
+- Related Requirements:
+  - [#20](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#annotation)
+  - Initiating Actor: Researcher
+  - Actor’s Goal: To view the sentence as a dependency tree
+  - Participating Actor: None
+  - Preconditions: A search has been performed
+  - Postconditions: A modal pops up containing the dependency tree
+- Flow of Events for Main Success Scenario:
+  - -> 1. The researcher clicks on a word
+  - <- 2. The system displays the metainfo of that word
+  - -> 3. The researcher clicks on the button "show tree" in the metadata
+  - <- 4. The system renders a modal with the dependency tree
