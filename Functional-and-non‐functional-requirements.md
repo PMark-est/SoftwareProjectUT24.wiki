@@ -110,7 +110,7 @@
     - [#25](https://github.com/PMark-est/SoftwareProjectUT24/issues/25)
     - Status: Finished
 
-## Export and Annotation
+## Annotation
 
 ### COULD HAVE
 
