@@ -29,12 +29,11 @@
    - [#11](https://github.com/PMark-est/SoftwareProjectUT24/issues/11)
    - Status: Finished
 
-### SHOULD HAVE
+### WON'T HAVE
 
 6. As a researcher, I want to see what words are related, so I can understand the intended structure of the sentence.
    - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
    - [#28](https://github.com/PMark-est/SoftwareProjectUT24/issues/28)
-   - Status: Unassigned
 
 ## Search and Filtering
 
@@ -44,12 +43,12 @@
 
    - [UC3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc3-extended-search-based-off-attributes)
    - [#23](https://github.com/PMark-est/SoftwareProjectUT24/issues/23)
-   - Status: Unassigned
+   - Status: Finished
 
 8. As a researcher, I want to search for sentences based off the correction, so that I find incorrect sentences based on the correction.
    - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
    - [#20](https://github.com/PMark-est/SoftwareProjectUT24/issues/20)
-   - Status: Unassigned
+   - Status: Finished
 9. As a researcher, I want to filter sentences based on error type so I can better study certain errors.
    - [UC2](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc2-filtering-error-annotations-by-category)
    - [#15](https://github.com/PMark-est/SoftwareProjectUT24/issues/15)
@@ -85,15 +84,17 @@
     - [UC5](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc5-corpus-adding-by-logged-in-user)
     - [#27](https://github.com/PMark-est/SoftwareProjectUT24/issues/27)
     - Status: Unassigned
+15. As a researcher, I want to specify whether a positional attribute should behave as a dropdown menu or a textual search in the extended search feature, so that pointless attributes aren't rendered as dropdown lists (for example a dropdown list containing every word is pointless)
+    - Status: Unassigned
 
 ## Error Analysis and Presentation
 
 ### MUST HAVE
 
-15. As a researcher, I want to choose the presentation mode of the results (KWIC or Context) so I can choose the most comfortable mode for my needs.
+16. As a researcher, I want to choose the presentation mode of the results (KWIC or Context) so I can choose the most comfortable mode for my needs.
     - [#22](https://github.com/PMark-est/SoftwareProjectUT24/issues/22)
-    - Status: Unassigned
-16. As a researcher, I want to search based off of additional details of a sentence and its words (e.g., morphological properties, sentence source).
+    - Status: Finished
+17. As a researcher, I want to search based off of additional details of a sentence and its words (e.g., morphological properties, sentence source).
     - [UC3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc3-extended-search-based-off-attributes)
     - [#19](https://github.com/PMark-est/SoftwareProjectUT24/issues/19)
     - Status: Unassigned
@@ -103,22 +104,21 @@
 18. As a researcher, I want different types of errors to be highlighted in different colors, so that I can more easily identify the same type of errors.
     - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
     - [#24](https://github.com/PMark-est/SoftwareProjectUT24/issues/24)
-    - Status: Unassigned
+    - Status: Finished
 19. As a researcher, I want to be able to see all the errors on a given sentence so that I can better understand what the corrected sentence looks like.
     - [UC4](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc4-advanced-search-and-visualisation)
     - [#25](https://github.com/PMark-est/SoftwareProjectUT24/issues/25)
-    - Status: Unassigned
+    - Status: Finished
 
 ## Export and Annotation
 
 ### COULD HAVE
 
-20. As a researcher, I want to export search results in a common format so I can work on them using external tools.
+20. As a researcher, I want to be able to view the sentence as a dependency tree, so that I am able to see what words are related to each other and how they are (i.e one word is another ones verb etc)
     - Status: Unassigned
-21. As a researcher, I want to annotate mistakes so that I don’t have to edit XML by hand.
+21. As a researcher, I want to filter the sentences such that only one error type is annotated at a time, so that I can more conveniently analyze a certain type of mistake.
     - Status: Unassigned
-22. As a researcher, I want to annotate what words are related to each other so that I don’t have to edit XML by hand.
-    - Status: Unassigned
+22. As a researcher, I want to be able to generate a vrt base file from generic text that is either html or just unstructured text, so that I don't painstakingly have to do it by hand. 
 
 ## Won’t Have Features
 
