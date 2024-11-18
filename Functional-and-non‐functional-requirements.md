@@ -97,7 +97,7 @@
 17. As a researcher, I want to search based off of additional details of a sentence and its words (e.g., morphological properties, sentence source).
     - [UC3](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Use-Cases#uc3-extended-search-based-off-attributes)
     - [#19](https://github.com/PMark-est/SoftwareProjectUT24/issues/19)
-    - Status: Unassigned
+    - Status: Finished
 
 ### COULD HAVE
 
