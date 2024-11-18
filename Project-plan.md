@@ -165,3 +165,5 @@ A task is done when the corresponding issue or issues are closed, the associated
   - Gather feedback (0.5hrs)
   - Retro with team (1hrs)
 - Refine use case 6 if needed (20hrs)
+
+- Implementation of one off user stories not related to use cases (30h)
