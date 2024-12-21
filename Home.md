@@ -5,3 +5,5 @@ Meetings with customer: [Meeting minutes](https://github.com/PMark-est/SoftwareP
 [Peer review](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Peer-review)
 
 [Peer review response](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Peer-review#response)
+
+[Acceptence tests](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Acceptance-tests)
