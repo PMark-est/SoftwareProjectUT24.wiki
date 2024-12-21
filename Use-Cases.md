@@ -109,7 +109,7 @@
   - <- 2a. The system returns nothing
 
 
-# UC5: Corpus adding by logged in user
+# UC5: Corpus adding
 
 - Related Requirements:
   - [#11](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
@@ -117,32 +117,18 @@
   - [#13](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
   - [#14](https://github.com/PMark-est/SoftwareProjectUT24/wiki/Functional-and-non%E2%80%90functional-requirements#corpus-management-and-control)
 - Initiating Actor: Researcher
-- Actor’s Goal: To add a new corpus to the system and configure it
+- Actor’s Goal: To add a new corpus to the system
 - Participating Actor: None
-- Preconditions: The user is not logged in
+- Preconditions: None
 - Postconditions: The corpus is selectable and queriable
 - Flow of Events for Main Success Scenario:
-  - -> 1. The researcher logs in
-  - <- 2. The system displays a success message and displays a "add corpus" button
-  - -> 3. The researcher adds a .vrt annotated corpus file via the "add corpus" button
-  - <- 4. The system encodes the file and allows it to be selected in the frontend
+  - <- 1. The system displays a "add corpus" button
+  - -> 2. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 3. The system encodes the file and allows it to be selected in the frontend
 - Flow of Events for Extensions:
-  - -> 1a. The researcher logs in
-  - <- 2a. The system displays a success message and displays a "add corpus" button
-  - -> 3a. The researcher adds a .vrt annotated corpus file via the "add corpus" button
-  - <- 4a. The system returns an error message if it failed the encoding process
-  ***
-  - -> 1b. The researcher logs in
-  - <- 2b. The system displays a success message and displays a "add corpus" button
-  - -> 3b. The researcher adds a .vrt annotated corpus file via the "add corpus" button
-  - <- 4b. The system encodes the file and allows it to be selected in the frontend
-  - -> 5b. The researcher configures the corpus
-  - <- 6b. The system acknowledges the changes
-  ***
-  - -> 1c. The researcher requests access
-  - <- 2c. The system displays a popup asking for their email and reason/explination
-  - -> 3c. The researcher fills out the form and clicks send
-  - <- 4c. The system automatically sends an email to the client
+  - <- 1a. The system displays a "add corpus" button
+  - -> 2a. The researcher adds a .vrt annotated corpus file via the "add corpus" button
+  - <- 3a. The system returns an error message if it failed the encoding process
 
 # UC6: Visualizing Syntax Trees
 - Related Requirements:
