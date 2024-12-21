@@ -16,3 +16,7 @@ For Mac there’s no build or installation instructions.
 # ACCEPTANCE TEST
 All implemented core functionalities work as intended. Implemented should and could haves also work as intended except for the bugs detailed above.
 
+
+# RESPONSE
+
+We added a comprehensive guide on how to get the backend working.
